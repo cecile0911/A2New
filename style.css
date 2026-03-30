@@ -1,11 +1,33 @@
+:root {
+  --colour01: black;
+  --colour02: white;
+  --colour03: coral;
+  --colour04: purple;
+  --border: dashed 0.2rem var(--colour03);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --colour01: white;
+    --colour02: black;
+  }
+}
+
 main {
   display: flex;
   flex-direction: column;
   height: 100vh;
+  background-color: var(--colour04);
+  border: var(--border);
 }
 
 .stageContainer {
   background-color: rgb(255, 191, 118);
   flex: 1;
   cursor: crosshair;
+}
+
+button {
+  color: var(--colour04);
+  border: var(--border);
 }
